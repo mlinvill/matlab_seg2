@@ -1,5 +1,6 @@
 # MATLAB SEG-2 Toolkit
 MATLAB toolkit for reading, writing, and working with SEG-2 seismic data files.
+Vibe coded, use at your own risk. This code has not been reviewed or extensively tested yet.
 
 This repository provides:
 - a package `+seg2` with public APIs for SEG-2 I/O and convenience utilities,
