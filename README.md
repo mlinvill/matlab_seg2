@@ -6,13 +6,17 @@ Vibe coded, use at your own risk. This code has not been reviewed or extensively
 This repository provides:
 - a package `+seg2` with public APIs for SEG-2 I/O and convenience utilities,
 - an example script for round-trip write/read,
-- a smoke test script for quick validation.
+- a smoke test script for quick validation,
+- a comprehensive API test suite for broader coverage.
 
 ## Repository layout
 - `+seg2/` — public toolkit functions
 - `+seg2/private/` — internal helpers for parsing/encoding
 - `examples/seg2_roundtrip_demo.m` — quick demo
 - `tests/seg2_smoke_test.m` — smoke test
+- `tests/seg2_api_test.m` — comprehensive API coverage test
+- `tests/seg2_negative_fixture_test.m` — malformed-file fixture tests
+- `tests/run_all_tests.m` — runs all test scripts
 
 ## Requirements
 - MATLAB (recommended R2018b+)
@@ -157,6 +161,24 @@ Run smoke test:
 
 ```matlab
 run('/path/to/matlab_seg2/tests/seg2_smoke_test.m');
+```
+
+Run comprehensive API suite:
+
+```matlab
+run('/path/to/matlab_seg2/tests/seg2_api_test.m');
+```
+
+Run malformed-file fixture suite:
+
+```matlab
+run('/path/to/matlab_seg2/tests/seg2_negative_fixture_test.m');
+```
+
+Run everything:
+
+```matlab
+run('/path/to/matlab_seg2/tests/run_all_tests.m');
 ```
 
 ## Troubleshooting
